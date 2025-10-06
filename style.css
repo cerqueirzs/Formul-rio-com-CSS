@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap');
+/* aqui determinamos  o valor do doc inteiro,o asterisco seleciona tudo*/
+*{ 
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box; /*para nao aumentar a caixa conforrme o conteudo, só com os valores que eu passar*/
+    font-family: "Fugaz One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+} 
+/* aqui nessa caixa nós centralizamis a caixa, tanto na largura quanto na altura. Também arrumamos no tamanho da tela e colocamos a img*/
+body{
+    display: flex; /*ativa o flexbox*/
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /*Deixa o tamanho da tela conforme a tela em que foi aberta*/
+    background-image: url(./img/wallpaper.jpg);
+}
+/* nesse container eu centralzei a caixa, coloquei o espaçamento, e colocamos uma sombra na caixa*/
+.container{
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2); /*aqui eu mudei a cor e a pronfundidade da borda*/
+    border-radius: 10px;
+    color: #fff;
+    padding: 30px 40px; /*aqui eu altero o espaçamento entre o conteudo e a caixa*/
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);  /*adicionei uma sombraa*/
+    backdrop-filter: blur(25px);
+}
+/* aqui eu alterei UMA coisa só dentro de uma caixa, nesse caso alterei o h1 que está dentro do container*/
+.container h1
+{
+    text-align: center;
+    font-size: 2em;
+}
+/* aqui nós arrumamos o espaçamento e a posição do elemento*/
+.caixa-botao{
+     /*border: 2px solid; ( fazendo isso da para vizualizar o tamanho da caixa*/
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    position: relative; /* muda a posição do elemento de acordo com a necessidade ( pra acompanhar o tamanho da caixa)*/
+} 
+/* nessa caixa arrumamos a largura, altura e cores*/
+.caixa-botao input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid;
+    border-radius: 40px;
+    outline: none; /* aqui a gente tirou a borda branca do input*/
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+/*aqui a gente também mudou só uma coisa dentro de uma caixa, nesse caso mudamos a cor do placeholder que esta dentro da caixa-botao*/
+.caixa-botao input::placeholder{
+    color: #686767;
+}
+/* movemos o icone e escolhemos onde ele deve ficar (colocamos dentro do input e tambem mudamos o tamamnho*/
+.caixa-botao i{
+    position: absolute;
+    right: 20px;
+    top: 35%;
+    font-size: 20px;
+}
+/* alinhamos os paragrafos dendro da caixa*/
+.lembrar-senha{
+    display: flex; /*para mexer no eixo principal*/
+    justify-content: space-between; /*aqui a gente colocou um espaçamento entre os paragrafos e grudamos nas extremidades*/
+}
+/* alteramos a forma de como fica o checkbox*/
+.lembrar-senha label input{
+    margin-right: 5px;
+    accent-color: #fff; /*a gente usa pa mudar a cor de fundo do checkbox*/
+}
+.lembrar-senha a{
+    text-decoration: none; /* esse aqui serve pra nao ter nenhuma decoração do texto*/
+    color: #fff;
+
+}
+/* para que tenha o underline em baixo  do link, para sinalizar que é um link*/
+.lembrar-senha a:hover{
+    text-decoration: underline;
+}
+/* mexemos ma largura do botao 'login', mudamos cor, tamanho da letra, grossura da letra e colocamos um a sombra*/
+.login{
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border: none;
+    border-radius: 40px;
+    font-size: 1em;
+    color: #333;
+    font-weight: 600; /*largura da letra*/
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1); /*coloca uma sombra no fundo do login*/
+    margin-top: 20px;
+    cursor: pointer ;
+}
+/* para que quando o mouse fique em cim do botao de login o botao tenha uma animação e também colocamos uma forma de temporizador na transição*/
+.login:hover{
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    color: #fff; 
+    transition: 0.5s; /*para colocarmos um time na transição*/
+}
+.registro{
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+.registro a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+.registro a:hover{
+    text-decoration: underline;
+   
+}
